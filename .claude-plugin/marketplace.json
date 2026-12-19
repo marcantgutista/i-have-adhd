@@ -1,14 +1,14 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "i-have-adhd",
-  "description": "Shape Claude Code output for an ADHD reader. Action-first, numbered steps, no tangents.",
+  "description": "Adapta las respuestas de Claude Code a un lector con TDAH. Primero la acción, pasos numerados, sin digresiones.",
   "owner": {
     "name": "Ayoub G."
   },
   "plugins": [
     {
       "name": "i-have-adhd",
-      "description": "Action-first, ADHD-friendly output shaping for Claude Code.",
+      "description": "Respuestas de Claude Code adaptadas a un lector con TDAH, con la acción primero.",
       "source": "./",
       "category": "productivity"
     }

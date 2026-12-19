@@ -16,7 +16,7 @@ const SKILL_PATH = join(
   EXTENSION_DIR,
   "..",
   "skills",
-  "i-have-adhd",
+  "tengo-tdah",
   "SKILL.md",
 );
 const STATE_ENTRY_TYPE = "i-have-adhd-state";

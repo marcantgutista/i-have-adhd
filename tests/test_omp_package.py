@@ -19,11 +19,11 @@ class OmpPackageTest(unittest.TestCase):
         )
 
     def test_skill_remains_explicitly_invoked(self):
-        skill = (ROOT / "skills" / "i-have-adhd" / "SKILL.md").read_text(
+        skill = (ROOT / "skills" / "tengo-tdah" / "SKILL.md").read_text(
             encoding="utf8"
         )
         frontmatter = skill.split("---\n", 2)[1]
-        self.assertIn("name: i-have-adhd", frontmatter)
+        self.assertIn("name: tengo-tdah", frontmatter)
         self.assertIn("disable-model-invocation: true", frontmatter)
 
 

@@ -54,7 +54,7 @@ try {
   // Only fire when the user has opted in.
   if (!fs.existsSync(flagPath)) process.exit(0);
 
-  const skillPath = path.join(scriptDir, "..", "skills", "i-have-adhd", "SKILL.md");
+  const skillPath = path.join(scriptDir, "..", "skills", "tengo-tdah", "SKILL.md");
   if (!fs.existsSync(skillPath)) process.exit(0);
 
   // Strip a leading YAML frontmatter block (--- ... --- at the very top of file).
@@ -68,7 +68,7 @@ try {
 
   const text =
     "ADHD MODE ACTIVE (always-on). The ruleset below applies to every response. " +
-    '"stop adhd mode" turns it off for this session; ' +
+    '"detener el modo TDAH" or "modo predeterminado" turns it off for this session; ' +
     `delete ${flagPath} to turn always-on off for good.\n\n${body}\n`;
 
   // Copilot only consumes a JSON object with additionalContext from a

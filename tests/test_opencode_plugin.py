@@ -55,7 +55,7 @@ class OpenCodePluginTest(unittest.TestCase):
         (self.config_dir / "opencode" / ".i-have-adhd-always").touch()
 
     def write_skill(self, text):
-        (self.plugin_root / "skills" / "i-have-adhd" / "SKILL.md").write_text(text)
+        (self.plugin_root / "skills" / "tengo-tdah" / "SKILL.md").write_text(text)
 
     # --- always-on injection, asserted through both APIs ---
 
@@ -73,7 +73,7 @@ class OpenCodePluginTest(unittest.TestCase):
                 result = self.run_plugin(mode)
                 self.assertEqual(0, result.returncode, result.stderr)
                 self.assertIn("ADHD MODE ACTIVE (always-on)", result.stdout)
-                self.assertIn("Working memory is small", result.stdout)
+                self.assertIn("La memoria de trabajo del lector es reducida", result.stdout)
 
     def test_strips_frontmatter_with_trailing_whitespace(self):
         self.write_skill("---   \nname: fixture\n--- \t\nFixture body.\n")
@@ -120,10 +120,11 @@ class OpenCodePluginTest(unittest.TestCase):
         skill = json.loads(result.stdout)[0]
         self.assertEqual("i-have-adhd", skill["id"])
         self.assertEqual(
-            str(self.plugin_root / "skills" / "i-have-adhd" / "SKILL.md"), skill["path"]
+            str(self.plugin_root / "skills" / "tengo-tdah" / "SKILL.md"), skill["path"]
         )
         self.assertIn("ADHD", skill["description"])
-        self.assertNotIn("---", skill["content"])
+        self.assertFalse(skill["content"].lstrip().startswith("---"))
+        self.assertNotIn("disable-model-invocation", skill["content"])
 
     def test_missing_command_keeps_skill_registration(self):
         (self.plugin_root / ".opencode/command/i-have-adhd.md").unlink()

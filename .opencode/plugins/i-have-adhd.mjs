@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const skillsDir = path.resolve(__dirname, '../../skills');
-const skillPath = path.join(skillsDir, 'i-have-adhd', 'SKILL.md');
+const skillPath = path.join(skillsDir, 'tengo-tdah', 'SKILL.md');
 const commandPath = path.join(__dirname, '..', 'command', 'i-have-adhd.md');
 
 const SKILL_ID = 'i-have-adhd';

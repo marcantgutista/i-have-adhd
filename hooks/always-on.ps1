@@ -28,7 +28,7 @@ try {
     exit 0
   }
 
-  $skillPath = Join-Path $scriptDir "../skills/i-have-adhd/SKILL.md"
+  $skillPath = Join-Path $scriptDir "../skills/tengo-tdah/SKILL.md"
   if (-not (Test-Path -LiteralPath $skillPath -PathType Leaf)) {
     exit 0
   }
@@ -54,7 +54,7 @@ try {
   }
 
   $banner = 'ADHD MODE ACTIVE (always-on). The ruleset below applies to every response. ' +
-    '"stop adhd mode" turns it off for this session; delete '
+    '"detener el modo TDAH" or "modo predeterminado" turns it off for this session; delete '
   $text = $banner + $flagPath + " to turn always-on off for good.`n`n" + $body + "`n"
 
   # Write UTF-8 bytes straight to stdout. [Console]::Out encodes through the

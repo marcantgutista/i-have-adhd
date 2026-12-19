@@ -104,7 +104,7 @@ class AlwaysOnHookTest(unittest.TestCase):
                 self.assertEqual("", result.stderr)
 
     def test_runtimes_strip_frontmatter_with_trailing_whitespace(self):
-        skill_path = self.plugin_root / "skills" / "i-have-adhd" / "SKILL.md"
+        skill_path = self.plugin_root / "skills" / "tengo-tdah" / "SKILL.md"
         skill_path.write_text("---   \nname: fixture\n--- \t\nFixture body.\n")
         (self.config_dir / ".i-have-adhd-always").touch()
         outputs = {}
@@ -125,7 +125,7 @@ class AlwaysOnHookTest(unittest.TestCase):
         # An opening --- with no closing delimiter is not frontmatter. Keeping
         # the whole file beats injecting a banner that promises "the ruleset
         # below" followed by nothing.
-        skill_path = self.plugin_root / "skills" / "i-have-adhd" / "SKILL.md"
+        skill_path = self.plugin_root / "skills" / "tengo-tdah" / "SKILL.md"
         skill_path.write_text("---\nname: fixture\nFixture body, fence never closed.\n")
         (self.config_dir / ".i-have-adhd-always").touch()
         outputs = {}
@@ -356,7 +356,7 @@ class AlwaysOnHookTest(unittest.TestCase):
         # writes [Console]::Out through the console code page -- IBM437 on a
         # default en-US install -- which has no mapping for these characters.
         body = "Regla: di la conclusion primero. \u4e2d\u6587\u89c4\u5219\u3002 Caf\u00e9 \u2014 r\u00e8gle."
-        skill_path = self.plugin_root / "skills" / "i-have-adhd" / "SKILL.md"
+        skill_path = self.plugin_root / "skills" / "tengo-tdah" / "SKILL.md"
         skill_path.write_text(f"---\nname: fixture\n---\n{body}\n", encoding="utf-8")
         (self.config_dir / ".i-have-adhd-always").touch()
         outputs = {}
