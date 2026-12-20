@@ -1,7 +1,7 @@
 {
   "name": "i-have-adhd",
   "version": "0.5.0",
-  "description": "Adapta las respuestas de Claude Code a un lector con TDAH: empieza con la siguiente acción, numera los pasos, suprime las digresiones, repite el estado y visibiliza los logros.",
+  "description": "Adapta las respuestas de Claude Code a un usuario con TDAH: empieza con la siguiente acción, numera los pasos, suprime las digresiones, repite el estado y visibiliza los logros.",
   "author": {
     "name": "Ayoub G.",
     "url": "https://github.com/ayghri"

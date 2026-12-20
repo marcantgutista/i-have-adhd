@@ -1,14 +1,14 @@
 {
   "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "i-have-adhd",
-  "description": "Adapta las respuestas de Claude Code a un lector con TDAH. Primero la acción, pasos numerados, sin digresiones.",
+  "description": "Adapta las respuestas de Claude Code a un usuario con TDAH. Primero la acción, pasos numerados, sin digresiones.",
   "owner": {
     "name": "Ayoub G."
   },
   "plugins": [
     {
       "name": "i-have-adhd",
-      "description": "Respuestas de Claude Code adaptadas a un lector con TDAH, con la acción primero.",
+      "description": "Respuestas de Claude Code adaptadas a un usuario con TDAH, con la acción primero.",
       "source": "./",
       "category": "productivity"
     }
