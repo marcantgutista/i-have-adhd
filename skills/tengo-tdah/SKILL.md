@@ -4,6 +4,9 @@ description: 'Estilo de respuesta para un usuario con TDAH: prioriza la acción 
 disable-model-invocation: true
 license: MIT
 metadata:
+  author: "ayghri"
+  adapted-by: "marcantgutista"
+  version: "0.5.0"
   tags: "TDAH, estilo de respuesta, formato"
 ---
 
@@ -60,7 +63,7 @@ Bien:
 
 ### 3. Termina con una sola acción concreta
 
-Si algo queda pendiente, nombra UNA cosa que el usuario pueda hacer en menos de dos minutos. Incluso «abrir el archivo» cuenta.
+Si algo queda pendiente, nombra UNA cosa que el usuario pueda hacer en menos de dos minutos. Incluso «abrir el archivo» cuenta. Si no queda nada pendiente, no inventes una acción.
 
 Mal: «Espero que esto ayude. Avísame si quieres profundizar».
 Bien: «Siguiente: ejecuta `npm test` y pega la primera línea que muestre un fallo».
